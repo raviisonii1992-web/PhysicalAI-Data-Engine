@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImplementationDictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" uid="3169331d186c46ffb6ca9ad57d469df2">
+  <PreprocessorDictionary uid="3169331d186c4666b6ca9ad57d469df2">
+    <Preprocessor uid="cab980cd8f0043d39c3b8ca236b4d28b" name="F_DAS_LONGI_PROFILE_2">
+      <start>#if (F_DAS_LONGI_PROFILE_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="3169331d186c4666b6ca9ad57d469dc5" name="F_DAS_LONGI_ACC_CTRL_3">
+      <start>#if (F_DAS_LONGI_ACC_CTRL_3 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="7826f55eb4694d81990a2fd08a08bd09" name="F_DAS_CURB_LIFTER_1">
+      <start>#if (F_DAS_CURB_LIFTER_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="46d3984e47a540a0bb5841ec4135611e" name="F_DAS_WAYPOINT_PATH_IPO_1">
+      <start>#if (F_DAS_WAYPOINT_PATH_IPO_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="9b0d63f4eb98487db4030bf521fbda7c" name="F_DAS_TORQUE_CONTROLLER_1">
+      <start>#if (F_DAS_TORQUE_CONTROLLER_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="135b950cc4f349b4802d40188b52f214" name="F_DAS_PARKING_PATH_IPO_1">
+      <start>#if (F_DAS_PARKING_PATH_IPO_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="938ca30ff3ef417993d1caa8bf0937d3" name="F_DAS_LATERAL_CONTROLLER_1">
+      <start>#if (F_DAS_LATERAL_CONTROLLER_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="a090f2ec0ed04239b6ce8e90f5233e24" name="F_DAS_VCTL_PLATFORM_1">
+      <start>#if (F_DAS_VCTL_PLATFORM_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b3e1d46528d244ad9f92b6211a199425" name="F_DAS_BSD_FILT_OUTPUT_1">
+      <start>#if (F_DAS_BSD_FILT_OUTPUT_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b2a1543f55164c1eadaed1ddad74f992" name="F_DAS_HAPTIC_1">
+      <start>#if (F_DAS_HAPTIC_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="ce1105c18598434a9f48a5e59dcdf76c" name="F_DAS_PREDICTED_PDC_1">
+      <start>#if (F_DAS_PREDICTED_PDC_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="454b428275454048bcb24b6e06dd56a1" name="F_DAS_SECTOR_1">
+      <start>#if (F_DAS_SECTOR_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4f3c55b1439743389b8cb1426938e36f" name="F_DAS_EXPLORATION_MODE_1">
+      <start>#if (F_DAS_EXPLORATION_MODE_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="36260c26b4114c62b08ed1f60f16d470" name="F_DAS_THREAT_ASSESSMENT_1">
+      <start>#if (F_DAS_THREAT_ASSESSMENT_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="abc53ca7b82a4977a3410e83e77623bd" name="F_DAS_EMGY_BRAKE_FREE_DRIVE_1">
+      <start>#if (F_DAS_EMGY_BRAKE_FREE_DRIVE_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="0a66aec94bf6408293199e8d4e5e2fbc" name="F_DAS_COMF_BRAKE_FREE_DRIVE_1">
+      <start>#if (F_DAS_COMF_BRAKE_FREE_DRIVE_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b6c758cc9ee5453f871d272820cd083d" name="F_DAS_PATH_V_PROF_OBJ_DIST_1">
+      <start>#if (F_DAS_PATH_V_PROF_OBJ_DIST_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="1b1e8c9e5db44dc495d49cf160f81828" name="F_DAS_PARK_OUT_PERP_FW_1">
+      <start>#if (F_DAS_PARK_OUT_PERP_FW_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="ef897f909b4f49fbae19928b2df28f73" name="F_DAS_PARK_OUT_PERP_BW_1">
+      <start>#if (F_DAS_PARK_OUT_PERP_BW_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="bedfe7fe9fab479d9598c6169f10d91a" name="F_DAS_PARK_OUT_PARA_1">
+      <start>#if (F_DAS_PARK_OUT_PARA_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="814955dfa22a40f1b6f6b986c0e781c8" name="F_DAS_PARK_PERP_FW_1">
+      <start>#if (F_DAS_PARK_PERP_FW_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b8f8492e4b734fb0ad9b613a5faa334c" name="F_DAS_PARK_PERP_BW_1">
+      <start>#if (F_DAS_PARK_PERP_BW_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="72672e7260b84caa89217987a874f5e3" name="F_DAS_PARK_PARA_BW_1">
+      <start>#if (F_DAS_PARK_PARA_BW_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="523f27914b1a4b2281fdba6fb6cd6943" name="F_DAS_MOPL_PLATFORM_1">
+      <start>#if (F_DAS_MOPL_PLATFORM_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="783b1490a3bf4994ae8f756d30782668" name="F_DAS_SLOT_DET_OUTPARKING_1">
+      <start>#if (F_DAS_SLOT_DET_OUTPARKING_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4afffa59b1a74957a241dc387ff9a6e8" name="F_DAS_SLOT_MANAGER_2">
+      <start>#if (F_DAS_SLOT_MANAGER_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="45b6851eff37465bbfa9b515feec876e" name="F_DAS_EXTERNAL_ODOMETRY_1">
+      <start>#if (F_DAS_EXTERNAL_ODOMETRY_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="7cb5e20d40244265a59850df3a2465a4" name="F_DAS_WCCA_1">
+      <start>#if (F_DAS_WCCA_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="e397ffadb87b417786d05d550d0e94b2" name="F_DAS_SWOF_1">
+      <start>#if (F_DAS_SWOF_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="1e540e5ce93b4c3db8a68ac3354ca64b" name="F_DAS_ODOMETRY_1">
+      <start>#if (F_DAS_ODOMETRY_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="c75c4644dc234d89b91a87a379d840cd" name="F_DAS_ULFX_BSD_SIDE_ASSIST_1">
+      <start>#if (F_DAS_ULFX_BSD_SIDE_ASSIST_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="e85361ae1145493da5ff5a09cf290c03" name="F_DAS_ULFX_BSD_XXX">
+      <start>#if ((F_DAS_ULFX_BSD_12CH_1 == F_DAS_ON) || (F_DAS_ULFX_BSD_10CH_1 == F_DAS_ON) || \
+     (F_DAS_ULFX_BSD_SIDE_ASSIST_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="fbf0af7ba24a40b4933151b77d36e42e" name="F_DAS_ULSD_BSD_1">
+      <start>#if (F_DAS_ULSD_BSD_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="bb95a5a30f4349018d3bbf85d32d4441" name="F_DAS_ULSD_HP_360_SEQUENCES_1">
+      <start>#if (F_DAS_ULSD_HP_360_SEQUENCES_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="6d31eaefe68f4c1ebe816e218897f579" name="F_DAS_ULSD_HP_360_SEQUENCES_1_ELSE">
+      <start>#if (F_DAS_ULSD_HP_360_SEQUENCES_1 != F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="357c82bda4fc4be3b36c39be5c6dc7d9" name="F_DAS_ULSD_AK_1">
+      <start>#if (F_DAS_ULSD_AK_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="c39f24d6f7e64598ba02f53998be1470" name="F_DAS_ULSD_HP_1">
+      <start>#if (F_DAS_ULSD_HP_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4ef229b4a312496789347a612f64207c" name="F_DAS_EXPLORATION_MODE_1||F_DAS_EXPLORATION_MODE_2">
+      <start>#if ((F_DAS_EXPLORATION_MODE_1 == F_DAS_ON) || (F_DAS_EXPLORATION_MODE_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="a58ed5ad81024c19bbfd535d69a9234f" name="F_DAS_SLOT_DET_OUTPARKING_1||F_DAS_SLOT_DET_OUTPARKING_2">
+      <start>#if ((F_DAS_SLOT_DET_OUTPARKING_1 == F_DAS_ON) || (F_DAS_SLOT_DET_OUTPARKING_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="53378be7003e40efbd5229aac507b2d5" name="F_DAS_SLOT_DETECTION_1">
+      <start>#if (F_DAS_SLOT_DETECTION_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="3e99a4cde17a459483a10e328b3989d0" name="F_DAS_SLOT_DETECTION_2||F_DAS_SLOT_DETECTION_3">
+      <start>#if ((F_DAS_SLOT_DETECTION_2 == F_DAS_ON) || (F_DAS_SLOT_DETECTION_3 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="7938972feab24c93a1c3cabf45629d28" name="F_DAS_SLOT_MANAGER_1||F_DAS_SLOT_MANAGER_2">
+      <start>#if ((F_DAS_SLOT_MANAGER_1 == F_DAS_ON) || (F_DAS_SLOT_MANAGER_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="6316a72e0b35480fafa171cf3f66a389" name="F_DAS_SLOT_DETECTION_1||F_DAS_SLOT_DETECTION_2">
+      <start>#if ((F_DAS_SLOT_DETECTION_1 == F_DAS_ON) || (F_DAS_SLOT_DETECTION_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="ad430a6a7b994e82b23b7b7ce41bc2e7" name="F_DAS_PARK_PARA_BW_1||F_DAS_PARK_PARA_BW_2">
+      <start>#if(F_DAS_PARK_PARA_BW_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="3e3759332f9d415fa152b69634bde2ae" name="F_DAS_TORQUE_CONTROLLER_2">
+      <start># if (F_DAS_TORQUE_CONTROLLER_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b32b8c75db0b435eb79b7a0c959ff45b" name="F_DAS_EMGY_BRAKE_FREE_DRIVE_1||F_DAS_COMF_BRAKE_FREE_DRIVE_1">
+      <start>#if (F_DAS_EMGY_BRAKE_FREE_DRIVE_1 == F_DAS_ON) || (F_DAS_COMF_BRAKE_FREE_DRIVE_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="75b0254a886e4be1b9f562a55449604f" name="F_DAS_LATERAL_CONTROLLER_2">
+      <start>#if (F_DAS_LATERAL_CONTROLLER_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="92240745a99a448ebf862c664412b64b" name="F_DAS_ULFX_BSD_12CH_1||F_DAS_ULFX_BSD_10CH_1||F_DAS_ULFX_BSD_SIDE_ASSIST_1">
+      <start>#if ((F_DAS_ULFX_BSD_12CH_1 == F_DAS_ON) || (F_DAS_ULFX_BSD_10CH_1 == F_DAS_ON) || (F_DAS_ULFX_BSD_SIDE_ASSIST_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="7564eb8d13124f41afd91b23863bc011" name="F_DAS_ODOMETRY_1&amp;&amp;F_DAS_EXTERNAL_ODOMETRY_1">
+      <start>#if ((F_DAS_ODOMETRY_1 == F_DAS_ON) &amp;&amp; (F_DAS_EXTERNAL_ODOMETRY_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="8a8c980c3d144009923b3b32b1a2fc42" name="F_DAS_ULSD_HP_1||F_DAS_ULSD_HP_FL_1">
+      <start>#if (F_DAS_ULSD_HP_1 == F_DAS_ON) || (F_DAS_ULSD_HP_FL_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="f4c5a5c742ab43a7b500094006c6b8df" name="F_DAS_HITCH_ANGLE_CTRL_1">
+      <start>#if (F_DAS_HITCH_ANGLE_CTRL_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="a349a3bf0f074fb1864ed1173e037ccb" name="F_DAS_PATH_FOLLOWER_1">
+      <start>#if (F_DAS_PATH_FOLLOWER_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="85784d7b307046b0803287207843604d" name="F_DAS_P4U_HOME_1">
+      <start>#if (F_DAS_P4U_HOME_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="66eeedd8e1634e08942d242cc8e69856" name="F_DAS_GRID_MAP_PATH_SEARCH_1">
+      <start>#if (F_DAS_GRID_MAP_PATH_SEARCH_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="f071bdcefd4c426daafdfe3d03618ff6" name="A_DAS_ULSD_AK_SENSIT_ADAPT">
+      <start>#  if (A_DAS_ULSD_AK_SENSIT_ADAPT == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="63ce33266cfd48ceab3c684559402642" name="F_DAS_VCTL_PLATFORM_1||F_DAS_EMGY_BRAKE_FREE_DRIVE_1">
+      <start>#if ((F_DAS_VCTL_PLATFORM_1 == F_DAS_ON) || (F_DAS_EMGY_BRAKE_FREE_DRIVE_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="0c7af0bbc76540a089a1cf879aea6c8e" name="F_DAS_PARK_PARA_BW_1">
+      <start>#if (F_DAS_PARK_PARA_BW_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="138ab1f488e14cf48e6993aa8c266314" name="F_DAS_PARK_PARA_BW_1||F_DAS_PARK_PARA_BW_2">
+      <start>#if ((F_DAS_PARK_PARA_BW_1 == F_DAS_ON) || (F_DAS_PARK_PARA_BW_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="c6306b424a5b4e0e8ab65d9e1f6ecaee" name="F_DAS_TRAILER_STATE_EST_1||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_TRAILER_STATE_EST_1 == F_DAS_ON) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="a73cfb23ad114ea69638eddc7c8376b2" name="F_DAS_TRAILER_ASSIST_1||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_TRAILER_ASSIST_1 == F_DAS_ON) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="ad1f6978ac5f4736bd7561abd051ade8" name="F_DAS_PARK_PARA_BW_2">
+      <start>#if (F_DAS_PARK_PARA_BW_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="271147c650db46198fd8bc7e8c92d5e5" name="F_DAS_DDP_1">
+      <start>#if (F_DAS_DDP_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b866a85b23d7446d98b1681a04d64990" name="F_DAS_PEDAL_MISS_APPLICATION_1">
+      <start>#if (F_DAS_PEDAL_MISS_APPLICATION_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="af88b203b7cc4d2f9d58f1387f2d823d" name="F_DAS_GNSS_AREA_LOCALIZE_1">
+      <start>#if (F_DAS_GNSS_AREA_LOCALIZE_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="bf657eb99fea4f668ba57de78aad722b" name="F_DAS_MAP_SLAM_PLATFORM_1">
+      <start>#if (F_DAS_MAP_SLAM_PLATFORM_1== F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="a32253d8dbec4f7f98617108f07b8a41" name="F_DAS_ULS_USV_COMMON_1">
+      <start>#if (F_DAS_ULS_USV_COMMON_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="65d1d8b7a928449db158e1459509d5cc" name="F_DAS_PARK_PERP_BW_1||F_DAS_PARK_PERP_BW_2||F_DAS_PARK_PERP_BW_3">
+      <start>#if (F_DAS_PARK_PERP_BW_1 == F_DAS_ON) || (F_DAS_PARK_PERP_BW_2 == F_DAS_ON) || (F_DAS_PARK_PERP_BW_3 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="2b06824ae8fb4497b8ac79a7a3bcd256" name="F_DAS_PARK_PERP_FW_1||F_DAS_PARK_PERP_FW_2">
+      <start>#if (F_DAS_PARK_PERP_FW_1 == F_DAS_ON) || (F_DAS_PARK_PERP_FW_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="899609e9273d4103910fb3eba35869a1" name="F_DAS_LINE_SLOT_DETECTION_2">
+      <start>#if (F_DAS_LINE_SLOT_DETECTION_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="ae918a6ca31a4f438913aa8d60f75f45" name="F_DAS_ULFX_3_FOR_HP_FL">
+      <start>#if (F_DAS_ULFX_3_FOR_HP_FL == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b3f2f3390bd64284a2e70e5fbb2ada33" name="F_DAS_GRID_MAP_PATH_SEARCH_1||F_DAS_PATH_FOLLOWER_1">
+      <start>#if ((F_DAS_GRID_MAP_PATH_SEARCH_1 == F_DAS_ON) || (F_DAS_PATH_FOLLOWER_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="47264628b16c44a98f44fc3642e20dff" name="F_DAS_THREAT_ASSESSMENT_1||F_DAS_THREAT_ASSESSMENT_2">
+      <start>#if (F_DAS_THREAT_ASSESSMENT_1 == F_DAS_ON) || (F_DAS_THREAT_ASSESSMENT_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="a3008939da3648bea03a9b6f18fe8bb0" name="F_DAS_SLOT_DET_OUTPARKING_2">
+      <start>#if (F_DAS_SLOT_DET_OUTPARKING_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="bb2f9171684f4a0bb2aa735416db3214" name="F_DAS_SLOT_MANAGER_2">
+      <start>#if (F_DAS_SLOT_MANAGER_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="9eacba405b184b9ebfc5ec2604f94431" name="F_DAS_MAP_PLATFORM_1">
+      <start>#if (F_DAS_MAP_PLATFORM_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="92edbf06b55c47d28ae6cca127fae753" name="F_DAS_PATH_FOLLOWER_1||F_DAS_MOPL_PLATFORM_1">
+      <start>#if (F_DAS_PATH_FOLLOWER_1 == F_DAS_ON) || (F_DAS_MOPL_PLATFORM_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="8a7e7f5096cb42ba8f55c556f99d0282" name="F_DAS_KOOL_1">
+      <start>#if (F_DAS_KOOL_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="cccab379c9564058aecb77b22ca74197" name="F_DAS_THREAT_ASSESSMENT_2">
+      <start>#if (F_DAS_THREAT_ASSESSMENT_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="ec082fa15fb64954b092a81664e99382" name="F_DAS_PATH_FOLLOWER_1&amp;&amp;F_DAS_MAP_SLAM_PLATFORM_1">
+      <start>#if ((F_DAS_PATH_FOLLOWER_1 == F_DAS_ON) &amp;&amp; (F_DAS_MAP_SLAM_PLATFORM_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="886fee7c7cb04e92a28561e01835dca0" name="F_DAS_ULS_FEAT_EXTRACTION_2">
+      <start>#if (F_DAS_ULS_FEAT_EXTRACTION_2 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="341ef037c80c4268817148d89cace811" name="F_DAS_ULS_USV_COMMON_1&amp;&amp;F_DAS_ULS_SENS_CFG_6_6_6_6">
+      <start>#if ((F_DAS_ULS_USV_COMMON_1 == F_DAS_ON) &amp;&amp; (A_DAS_ULS_SENS_CFG == F_DAS_ULS_SENS_CFG_6_6_6_6))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="a0599a5d3eea4e0683a15ac9dfe9917d" name="F_DAS_ULSD_HP_FL_1&amp;&amp;F_DAS_ULSD_BSD_2">
+      <start>#if ((F_DAS_ULSD_HP_FL_1== F_DAS_ON) &amp;&amp; (F_DAS_ULSD_BSD_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="cce7982d057c425fac9a34a586fd74d7" name="F_DAS_MAP_STA_ULS_1||F_DAS_EXTERNAL_STA_MAP_1">
+      <start>#if (F_DAS_MAP_STA_ULS_1 == F_DAS_ON) || (F_DAS_EXTERNAL_STA_MAP_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="605b2960b9b4428dbb6022e318aa943c" name="F_DAS_MAP_STA_NFORM_1||F_DAS_MAP_STA_NFORM_2==F_DAS_ON||F_DAS_MAP_STA_3DOD_1||F_DAS_EXTERNAL_STA_MAP_1">
+      <start>#if (F_DAS_MAP_STA_NFORM_1  == F_DAS_ON) || (F_DAS_MAP_STA_NFORM_2  == F_DAS_ON) || (F_DAS_MAP_STA_3DOD_1 == F_DAS_ON) || (F_DAS_EXTERNAL_STA_MAP_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="23d90da2b3f442f7b334aa31e99d99ea" name="F_DAS_MAP_DYN_FUSION_1||F_DAS_EXTERNAL_DYN_MAP_1">
+      <start>#if (F_DAS_MAP_DYN_FUSION_1 == F_DAS_ON) || (F_DAS_EXTERNAL_DYN_MAP_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="8ddedb7c940e42fa94d0e97490f35de2" name="F_DAS_MAP_STA_CNN_CURBS_1">
+      <start>#if (F_DAS_MAP_STA_CNN_CURBS_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="569906db7a3d4cb2a8864c9e7ad27780" name="F_DAS_MAP_STA_RADAR_FEAT_1||F_DAS_EXTERNAL_STA_MAP_1">
+      <start>#if (F_DAS_MAP_STA_RADAR_FEAT_1 == F_DAS_ON) || (F_DAS_EXTERNAL_STA_MAP_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="6685cc18a1df44b0945218858d0dcad5" name="F_DAS_MAP_STA_LIDAR_FEAT_1||F_DAS_EXTERNAL_STA_MAP_1">
+      <start>#if (F_DAS_MAP_STA_LIDAR_FEAT_1 == F_DAS_ON) || (F_DAS_EXTERNAL_STA_MAP_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4c9dc4e0ed5244ec962d27b4bf2b372c" name="F_DAS_EXPLORATION_MODE_1||F_DAS_EXPLORATION_MODE_2||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_EXPLORATION_MODE_1 == F_DAS_ON) || (F_DAS_EXPLORATION_MODE_2 == F_DAS_ON) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="d002322dfdc444b6b59e2a201dd65d8f" name="A_DAS_ENABLE_NEW_CFGD||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((A_DAS_ENABLE_NEW_CFGD == F_DAS_OFF) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="0ae37674be4a45a9955abf742e329c44" name="F_DAS_GRID_MAP_PATH_SEARCH_1||F_DAS_PATH_FOLLOWER_1||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_GRID_MAP_PATH_SEARCH_1 == F_DAS_ON) || (F_DAS_PATH_FOLLOWER_1 == F_DAS_ON) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="19a530685a0640478589e1af9b456395" name="F_DAS_GRID_MAP_PATH_SEARCH_1||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_GRID_MAP_PATH_SEARCH_1 == F_DAS_ON) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="dcf7cae0111e4534b3ca097d6c30c352" name="F_DAS_CAMERA_SLAM_1||F_DAS_CAMERA_SLAM_2||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_CAMERA_SLAM_1 == F_DAS_ON) || (F_DAS_CAMERA_SLAM_2 == F_DAS_ON) ||(F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="62253a92075d4e519426179e9dff8161" name="F_DAS_PATH_FOLLOWER_1&amp;&amp;F_DAS_CAMERA_SLAM_1||F_DAS_CAMERA_SLAM_2||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if (((F_DAS_PATH_FOLLOWER_1 == F_DAS_ON) &amp;&amp; ((F_DAS_CAMERA_SLAM_1 == F_DAS_ON) || (F_DAS_CAMERA_SLAM_2 == F_DAS_ON))) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="7f093c46d2004ef08ace134178fe3dc6" name="F_DAS_MAP_STA_CNN_CURBS_1||F_DAS_MAP_SVC_GND_FEATURES_3_5||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_MAP_STA_CNN_CURBS_1 == F_DAS_ON) || (F_DAS_MAP_SVC_GND_FEATURES_3_5 == F_DAS_ON) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="075818a680d7490f82d331a60254db76" name="F_DAS_P4U_HOME_1||F_DAS_DESTD_BMW_UCAP_CFGD">
+      <start>#if ((F_DAS_P4U_HOME_1 == F_DAS_ON) || (F_DAS_DESTD_BMW_UCAP_CFGD == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="d3eddbd9a7cd4d9ba4f3ef50e7258010" name="F_DAS_ODOMETRY_1||F_DAS_EXTERNAL_ODOMETRY_1">
+      <start>#if ((F_DAS_ODOMETRY_1 == F_DAS_ON) || (F_DAS_EXTERNAL_ODOMETRY_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="2d8ef827f33f4d94936bf0bda625eb7a" name="F_DAS_EMGY_BRAKE_FREE_DRIVE_1||F_DAS_PATH_FOLLOWER_1">
+      <start>#if ((F_DAS_EMGY_BRAKE_FREE_DRIVE_1 == F_DAS_ON) || (F_DAS_PATH_FOLLOWER_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="57b86c8a8bcd400faac49194cc610d67" name="F_DAS_PATH_FOLLOWER_1||F_DAS_MOPL_PLATFORM_1||F_DAS_EXPLORATION_MODE_1||F_DAS_EXPLORATION_MODE_2">
+      <start>#if ((F_DAS_PATH_FOLLOWER_1 == F_DAS_ON) || (F_DAS_MOPL_PLATFORM_1 == F_DAS_ON) || (F_DAS_EXPLORATION_MODE_1 == F_DAS_ON) || (F_DAS_EXPLORATION_MODE_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4fe28b72ecc64a9cb712667b9aa0e557" name="F_DAS_ULS_USV_COMMON_1||F_DAS_ULS_FEAT_EXTRACTION_1">
+      <start>#if ((F_DAS_ULS_USV_COMMON_1 == F_DAS_ON) || (F_DAS_ULS_FEAT_EXTRACTION_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="536cbbb52c2e4d6bad31410060112e1c" name="F_DAS_EXTERNAL_ODOMETRY_1&amp;&amp;F_DAS_PARK_PERP_BW_1||F_DAS_PARK_PERP_BW_2||F_DAS_PARK_PERP_FW_1||F_DAS_PARK_PERP_FW_2">
+      <start>#if ((F_DAS_EXTERNAL_ODOMETRY_1 == F_DAS_ON) &amp;&amp;\
+((F_DAS_PARK_PERP_BW_1 == F_DAS_ON) || (F_DAS_PARK_PERP_BW_2 == F_DAS_ON) ||\
+ (F_DAS_PARK_PERP_FW_1 == F_DAS_ON) || (F_DAS_PARK_PERP_FW_2 == F_DAS_ON)))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="f2dd3f7f35cb4c10b2a8ceb26194d195" name="A_DAS_ENABLE_NEW_CFGD_ON">
+      <start>#if (A_DAS_ENABLE_NEW_CFGD == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="b9ced77038004d6fabb7d8fa88d69ac4" name="F_DAS_THREAT_ASSESSMENT_2&amp;&amp;A_DAS_ENABLE_NEW_CFGD_ON">
+      <start>#if ((A_DAS_ENABLE_NEW_CFGD == F_DAS_ON) &amp;&amp; (F_DAS_THREAT_ASSESSMENT_2 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="9ee668d3ada34e5c8f7d0901e91b427d" name="F_DAS_BSD_1">
+      <start>#if (F_DAS_BSD_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4e6e61d985ac43938e38f08c96b87850" name="F_DAS_MAP_DYN_CAM_PD_1&amp;&amp;F_DAS_MANEUVER_OPERATOR_1">
+      <start>#if ((F_DAS_MANEUVER_OPERATOR_1 == F_DAS_ON) &amp;&amp; (F_DAS_MAP_DYN_CAM_PD_1 == F_DAS_ON))</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="6f29b5ebaf2f4979a541e755ee4b5f67" name="F_DAS_EXPL_MODE_USE_REF_LINE_1">
+      <start>#if (F_DAS_EXPL_MODE_USE_REF_LINE_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="c178fe8f966e476b976647e010524203" name="F_DAS_MANEUVER_OPERATOR_1">
+      <start>#if (F_DAS_MANEUVER_OPERATOR_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4ee9f0fbe4314ecebd69692c2313e930" name="F_DAS_BLIND_SPOT_DET_1">
+      <start>#if (F_DAS_BLIND_SPOT_DET_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="c975016faecc45a88b432863127057c1" name="F_DAS_ULS_1">
+      <start>#if (F_DAS_ULS_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="fab15f9381234c90ae56c614b8caf9fe" name="F_DAS_CAFS_AEB_1">
+      <start>#if (F_DAS_CAFS_AEB_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="9c232507810a4bd7b26f729a3b6974dc" name="F_DAS_CAFS_FCTA_1">
+      <start>#if (F_DAS_CAFS_FCTA_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="dbef9d9d017e49f18bcfef5809217398" name="F_DAS_CAFS_RCTA_1">
+      <start>#if (F_DAS_CAFS_RCTA_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="4468e38092d14f35bf696dc8daf101d9" name="F_DAS_CAFS_LCAS_1">
+      <start>#if (F_DAS_CAFS_LCAS_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="21968cdc63ae4918bbfd69ffa80fcae8" name="F_DAS_CAFS_DOWS_1">
+      <start>#if (F_DAS_CAFS_DOWS_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="1be28ae6e18b4d9c9823b522d972f256" name="F_DAS_CAFS_PLATFORM_1">
+      <start>#if (F_DAS_CAFS_PLATFORM_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="e939ce453a514854b0425794cbe14907" name="F_DAS_CAFS_RCWA_1">
+      <start>#if (F_DAS_CAFS_RCWA_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="225e46c0219e4f45829745ca52dc4e32" name="F_DAS_HITCHANGLE_TTT_1">
+      <start>#if( F_DAS_HITCHANGLE_TTT_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="7ade77e4c09c480cbc09af6d87cd9fc2" name="F_DAS_HITCHANGLE_AI_1">
+      <start>#if (F_DAS_HITCHANGLE_AI_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="aabef4da3cd34893b818574998f40f9e" name="F_DAS_ULS_USV_POWER_CLASS_1">
+      <start>#if (F_DAS_ULS_USV_POWER_CLASS_1 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+    <Preprocessor uid="d49c297a45024117b1332cfd2a75a569" name="F_DAS_PARK_PERP_FW_1||F_DAS_PARK_PERP_FW_2||F_DAS_PARK_PERP_FW_3">
+      <start>#if (F_DAS_PARK_PERP_FW_1 == F_DAS_ON) || (F_DAS_PARK_PERP_FW_2 == F_DAS_ON)|| (F_DAS_PARK_PERP_FW_3 == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description />
+    </Preprocessor>
+  </PreprocessorDictionary>
+</ImplementationDictionary>

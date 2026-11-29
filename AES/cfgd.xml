@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DVS_Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <IPCXmlPath />
+  <IPCXmlName />
+  <CFGXmlPath>CFG</CFGXmlPath>
+  <CFGXmlName>cfgd_CFG</CFGXmlName>
+  <CmnConfigurations>
+    <ApplicationName />
+    <LastSavingDate>2023-11-26T14:26:36.3515204+02:00</LastSavingDate>
+    <ToolVersion>07.121.00</ToolVersion>
+    <ToolRelease>VCON_07.121.00</ToolRelease>
+  </CmnConfigurations>
+  <ConfiguredModules>CFG</ConfiguredModules>
+  <OEM>Daimler</OEM>
+</DVS_Project>
