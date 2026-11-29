@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImplementationDictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" uid="6b77b51a2770494092c1f5106570f590">
+  <PreprocessorDictionary uid="0055f55a1b8b48eda9cb1b27710d5d11">
+    <Preprocessor uid="4d41444530305030b031323334353637" name="MADE_W_ENABLE">
+      <start>#if (MADE_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable MADE worker</description>
+    </Preprocessor>
+    <Preprocessor uid="5452525530305030b031323334353637" name="TRRU_W_ENABLE">
+      <start>#if (TRRU_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable TRRU worker</description>
+    </Preprocessor>
+    <Preprocessor uid="524f4d4f30305030b031323334353637" name="ROMO_W_ENABLE">
+      <start>#if (ROMO_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ROMO worker</description>
+    </Preprocessor>
+    <Preprocessor uid="454c434830305030b031323334353637" name="ELCH_W_ENABLE">
+      <start>#if (ELCH_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ELCH worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4f42454e30305030b031323334353637" name="OBEN_W_ENABLE">
+      <start>#if (OBEN_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable OBEN worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4c4f545230305030b031323334353637" name="LOTR_W_ENABLE">
+      <start>#if (LOTR_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable LOTR worker</description>
+    </Preprocessor>
+    <Preprocessor uid="5645464f30305030b031323334353637" name="VEFO_W_ENABLE">
+      <start>#if (VEFO_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable VEFO worker</description>
+    </Preprocessor>
+    <Preprocessor uid="454c4d4f30325030b030303132333435" name="ELMO02_W_ENABLE">
+      <start>#if (ELMO02_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ELMO02 worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4f4e434430305030b031323334353637" name="ONCD_W_ENABLE">
+      <start>#if (ONCD_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ONCD worker</description>
+    </Preprocessor>
+    <Preprocessor uid="414c434430305030b031323334353637" name="ALCD_W_ENABLE">
+      <start>#if (ALCD_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ALCD worker</description>
+    </Preprocessor>
+    <Preprocessor uid="5348494c30305030b031323334353637" name="SHIL_W_ENABLE">
+      <start>#if (SHIL_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable SHIL worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4452534d30305030b031323334353637" name="DRSM_W_ENABLE">
+      <start>#if (DRSM_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable DRSM worker</description>
+    </Preprocessor>
+    <Preprocessor uid="45474f5730305030b031323334353637" name="EGOW_W_ENABLE">
+      <start>#if (EGOW_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable EGOW worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4547505230305030b031323334353637" name="EGPR_W_ENABLE">
+      <start>#if (EGPR_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable EGPR worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4546554c30305030b031323334353637" name="EFUL_W_ENABLE">
+      <start>#if (EFUL_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable EFUL worker</description>
+    </Preprocessor>
+    <Preprocessor uid="414c465530305030b031323334353637" name="ALFU_W_ENABLE">
+      <start>#if (ALFU_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ALFU worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4143434630305030b031323334353637" name="ACCF_W_ENABLE">
+      <start>#if (ACCF_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ACCF worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4449564130305030b031323334353637" name="DIVA_W_ENABLE">
+      <start>#if (DIVA_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable DIVA worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4553504c30305030b031323334353637" name="ESPL_W_ENABLE">
+      <start>#if (ESPL_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ESPL worker</description>
+    </Preprocessor>
+    <Preprocessor uid="524f504c30305030b031323334353637" name="ROPL_W_ENABLE">
+      <start>#if (ROPL_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ROPL worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4c41415030305030b031323334353637" name="LAAP_W_ENABLE">
+      <start>#if (LAAP_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable LAAP worker</description>
+    </Preprocessor>
+    <Preprocessor uid="5452414330305030b031323334353637" name="TRAC_W_ENABLE">
+      <start>#if (TRAC_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable TRAC worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4553414230305030b031323334353637" name="ESAB_W_ENABLE">
+      <start>#if (ESAB_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable ESAB worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4c41435430305030b031323334353637" name="LACT_W_ENABLE">
+      <start>#if (LACT_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable LACT worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4c4f435430305030b031323334353637" name="LOCT_W_ENABLE">
+      <start>#if (LOCT_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable LOCT worker</description>
+    </Preprocessor>
+    <Preprocessor uid="524c455330305030b031323334353637" name="RLES_W_ENABLE">
+      <start>#if (RLES_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable RLES worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4c4f545130305030b031323334353637" name="LOTQ_W_ENABLE">
+      <start>#if (LOTQ_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable LOTQ worker</description>
+    </Preprocessor>
+    <Preprocessor uid="4655534130305030b031323334353637" name="FUSA_W_ENABLE">
+      <start>#if (FUSA_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable FUSA worker</description>
+    </Preprocessor>
+    <Preprocessor uid="8368d68d686f4cb4a7cc9e9eea8423b6" name="HODL_W_ENABLE">
+      <start>#if (HODL_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable HODL worker</description>
+    </Preprocessor>
+    <Preprocessor uid="dd4dec35a7f248fd94502c48116f8aac" name="HODN_W_ENABLE">
+      <start>#if (HODN_W_ENABLE == F_DAS_ON)</start>
+      <end>#endif</end>
+      <description>Functional Identifier to enable HODN worker</description>
+    </Preprocessor>
+  </PreprocessorDictionary>
+</ImplementationDictionary>
